@@ -1,0 +1,33 @@
+# ── private / report docs ─────────────────────────────────────
+mds/
+DETAILS_FOR_REPORT.md
+*.pdf
+
+# ── trained models ────────────────────────────────────────────
+models/*.keras
+models/pg_checkpoints/
+models/dqn_checkpoints/
+models/ac_checkpoints/
+
+# ── generated metrics and plots ───────────────────────────────
+metrics/
+
+# ── colab temp patched scripts ────────────────────────────────
+notebooks/*_gpu.py
+notebooks/tmp*.py
+
+# ── python ────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# ── jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── os ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
